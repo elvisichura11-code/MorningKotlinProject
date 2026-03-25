@@ -11,6 +11,8 @@ fun main() {
 
     day()
 
+    student()
+
 
 
 
@@ -23,14 +25,14 @@ fun day(){
 
     println("Today is Wednesday")
 
+
+
+
+
+}
 fun student(){
-    println()
-
-
-
+    println("My name is Zion")
 }
 
 
 
-
-}
